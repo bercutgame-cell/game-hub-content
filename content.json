@@ -1,7 +1,6 @@
 {
   "version": 2,
   "branding": {
-    "name": "GAME HUB",
     "logoPrefix": "GAME",
     "logoAccent": "HUB"
   },
@@ -82,20 +81,20 @@
     {
       "id": "subway",
       "title": "SUBWAY SURFERS",
-      "description": "Беги по рельсам, собирай монеты и избегай препятствий",
-      "image_url": "",
-      "target_url": "",
       "button_label": "Играть",
+      "description": "Беги по рельсам, собирай монеты и избегай препятствий",
+      "target_url": "",
+      "theme": "cyan",
+      "image_url": "",
       "active": true,
-      "sort_order": 50,
-      "theme": "cyan"
+      "sort_order": 50
     }
   ],
   "sports": {
     "title": "Спортивные события",
     "description": "",
-    "image_url": "/assets/sports-banner.webp",
     "target_url": "https://r1wqqtz.com/v3/landing-page/casino?p=evxw",
+    "image_url": "/assets/sports-banner.webp",
     "active": true
   },
   "profile": {
