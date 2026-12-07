@@ -85,7 +85,7 @@
       "description": "Беги по рельсам, собирай монеты и избегай препятствий",
       "target_url": "",
       "theme": "cyan",
-      "image_url": "",
+      "image_url": "https://raw.githubusercontent.com/bercutgame-cell/game-hub-content/main/uploads/1796671702924-6d2437df.webp",
       "active": true,
       "sort_order": 50
     }
