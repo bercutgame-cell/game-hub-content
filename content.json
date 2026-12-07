@@ -85,7 +85,7 @@
       "description": "Беги по рельсам, собирай монеты и избегай препятствий",
       "target_url": "",
       "theme": "cyan",
-      "image_url": "https://raw.githubusercontent.com/bercutgame-cell/game-hub-content/main/uploads/1796671702924-6d2437df.webp",
+      "image_url": "/subway-surfers.webp?v=2",
       "active": true,
       "sort_order": 50
     }
