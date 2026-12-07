@@ -77,17 +77,6 @@
       "active": true,
       "sort_order": 40,
       "theme": "cyan"
-    },
-    {
-      "id": "subway",
-      "title": "SUBWAY SURFERS",
-      "button_label": "Играть",
-      "description": "Беги по рельсам, собирай монеты и избегай препятствий",
-      "target_url": "",
-      "theme": "cyan",
-      "image_url": "/subway-surfers.webp?v=2",
-      "active": true,
-      "sort_order": 50
     }
   ],
   "sports": {
