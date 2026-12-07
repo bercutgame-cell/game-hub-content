@@ -1,4 +1,128 @@
 {
-  "version": 1,
-  "items": []
+  "version": 2,
+  "branding": {
+    "name": "GAME HUB",
+    "logoPrefix": "GAME",
+    "logoAccent": "HUB"
+  },
+  "navigation": [
+    {
+      "id": "games",
+      "label": "🎮 Игры",
+      "target": "games"
+    },
+    {
+      "id": "sports",
+      "label": "🏆 Спорт",
+      "target": "sports"
+    },
+    {
+      "id": "profile",
+      "label": "👤 Профиль",
+      "target": "profile"
+    }
+  ],
+  "languages": [
+    "ru",
+    "en",
+    "pl"
+  ],
+  "hero": {
+    "title": "GAME HUB",
+    "subtitle": "Игры и спортивные события в одном месте",
+    "button": "▶ PLAY NOW",
+    "image_url": ""
+  },
+  "gamesTitle": "🎮 Популярные игры",
+  "games": [
+    {
+      "id": "aviator",
+      "title": "AVIATOR",
+      "description": "Играй и следи за полётом",
+      "image_url": "/assets/game-aviator.jpg",
+      "target_url": "",
+      "button_label": "Играть",
+      "active": true,
+      "sort_order": 10,
+      "theme": "pink"
+    },
+    {
+      "id": "falling",
+      "title": "FALLING PICKAXE",
+      "description": "Добывай кристаллы и изучай механику",
+      "image_url": "/assets/game-falling-pickaxe.jpg",
+      "target_url": "",
+      "button_label": "Играть",
+      "active": true,
+      "sort_order": 20,
+      "theme": "blue"
+    },
+    {
+      "id": "tower",
+      "title": "TOWER RUSH",
+      "description": "Покоряй уровни и башни",
+      "image_url": "/assets/game-tower-rush.jpg",
+      "target_url": "",
+      "button_label": "Играть",
+      "active": true,
+      "sort_order": 30,
+      "theme": "gold"
+    },
+    {
+      "id": "avia",
+      "title": "AVIA MASTERS 2",
+      "description": "Авиационные игровые события",
+      "image_url": "/assets/game-avia-masters-2.jpg",
+      "target_url": "",
+      "button_label": "Играть",
+      "active": true,
+      "sort_order": 40,
+      "theme": "cyan"
+    },
+    {
+      "id": "subway",
+      "title": "SUBWAY SURFERS",
+      "description": "Беги по рельсам, собирай монеты и избегай препятствий",
+      "image_url": "/assets/IMG_0966.webp",
+      "target_url": "",
+      "button_label": "Играть",
+      "active": true,
+      "sort_order": 50,
+      "theme": "cyan"
+    }
+  ],
+  "sports": {
+    "title": "Спортивные события",
+    "description": "",
+    "image_url": "/assets/sports-banner.webp",
+    "target_url": "https://r1wqqtz.com/v3/landing-page/casino?p=evxw",
+    "active": true
+  },
+  "profile": {
+    "title": "Профиль",
+    "description": "Раздел профиля GAME HUB. Войдите через Telegram, чтобы продолжить работу с приложением."
+  },
+  "footer": {
+    "text": "18+. Азартные игры связаны с риском финансовых потерь. Доступность и законность зависят от страны. Участвуйте только там, где это разрешено законом и правилами платформы."
+  },
+  "translations": {
+    "ru": {
+      "hero": "Игры и спортивные события в одном месте",
+      "games": "🎮 Популярные игры",
+      "sport": "Спортивные события",
+      "play": "Играть"
+    },
+    "en": {
+      "hero": "Games and sports events in one place",
+      "games": "🎮 Popular games",
+      "sport": "Sports events",
+      "play": "Play"
+    },
+    "pl": {
+      "hero": "Gry i wydarzenia sportowe w jednym miejscu",
+      "games": "🎮 Popularne gry",
+      "sport": "Wydarzenia sportowe",
+      "play": "Graj"
+    }
+  }
 }
