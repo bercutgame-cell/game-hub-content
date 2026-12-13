@@ -1,22 +1,52 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#061522"><meta name="description" content="Игра тут — переход в Telegram"><title>Игра тут</title>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#03101d"><meta name="description" content="Игра тут — наш Telegram">
+<title>Игра тут</title>
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;padding:18px;background:radial-gradient(ellipse at 50% 35%,#14516c,#071827 58%,#030b13);font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#f5fbff;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:linear-gradient(90deg,transparent 0 39px,#46dff8 40px,transparent 41px),linear-gradient(transparent 0 39px,#46dff8 40px,transparent 41px);background-size:40px 40px;mask-image:linear-gradient(#000,transparent)}
-main{width:min(100%,480px);position:relative}.card{position:relative;overflow:hidden;text-align:center;padding:25px 20px 27px;border:2px solid #37eaff;border-radius:24px;background:linear-gradient(160deg,#0c2d43f5,#04111df7);box-shadow:0 0 0 5px #00dfff17,0 0 45px #00cfff42,inset 0 0 35px #00cfff12}
-.eyebrow{font-size:10px;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:#9defff}
-.scene{height:255px;position:relative;margin:7px auto 6px;border:1px solid #43eaff38;border-radius:18px;background:linear-gradient(180deg,#10384e,#071827 85%);clip-path:polygon(12% 0,88% 0,100% 18%,100% 100%,0 100%,0 18%);overflow:hidden}
-.scene:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 37px,#7aefff13 38px 40px),repeating-linear-gradient(0deg,transparent 0 37px,#7aefff13 38px 40px)}
-.torch{position:absolute;top:22px;width:22px;height:32px;background:#ffd45a;border:4px solid #70421d;box-shadow:0 0 24px 9px #ffad34}.left{left:12%}.right{right:12%}
-.avatar{position:absolute;left:50%;top:18px;transform:translateX(-50%);width:170px;height:183px;filter:drop-shadow(0 0 18px #00dfff7a)}
-.hood{position:absolute;left:16px;top:0;width:138px;height:151px;border:9px solid #2c4259;border-radius:48% 48% 28% 28%;background:linear-gradient(135deg,#405a76,#0b192b 72%);clip-path:polygon(50% 0,100% 22%,94% 88%,72% 100%,28% 100%,6% 88%,0 22%)}
-.face{position:absolute;left:29px;top:48px;width:82px;height:75px;background:linear-gradient(135deg,#e9ae6d,#a85d32);clip-path:polygon(12% 0,88% 0,100% 78%,50% 100%,0 78%)}
-.eye{position:absolute;top:29px;width:18px;height:8px;background:#43eaff;box-shadow:0 0 10px #43eaff;transform:skew(-18deg)}.eye.a{left:13px}.eye.b{right:13px}
-.mask{position:absolute;left:4px;bottom:0;width:74px;height:31px;background:#07111e;border:2px solid #8befff;clip-path:polygon(0 0,100% 0,84% 100%,16% 100%)}.mask:after{content:"♛";color:#fff;font-size:22px;line-height:26px}
-.pickaxe{position:absolute;right:-6px;top:60px;width:98px;height:98px;transform:rotate(34deg);filter:drop-shadow(0 0 13px #00eaff)}.pickaxe:before{content:"";position:absolute;left:42px;top:20px;width:13px;height:91px;border:3px solid #b5fbff;background:linear-gradient(90deg,#86552c,#dba04e,#70431f)}.pickaxe:after{content:"";position:absolute;left:1px;top:8px;width:100px;height:29px;border:4px solid #c4ffff;background:linear-gradient(#8cffff,#00a9d5 65%,#075c83);clip-path:polygon(0 0,100% 0,84% 100%,16% 100%)}
-.gem{position:absolute;width:22px;height:22px;background:linear-gradient(135deg,#e0ffff,#00bde8 65%,#08719f);transform:rotate(45deg);box-shadow:0 0 18px #18dfff}.g1{left:12%;bottom:24px}.g2{right:12%;bottom:39px;width:17px;height:17px}
-h1{margin:8px 0 0;font-size:clamp(58px,14vw,76px);line-height:.9;font-weight:1000;letter-spacing:-.06em;text-transform:uppercase;color:#fff;text-shadow:0 4px #52667a,0 8px #152b3f,0 0 24px #00dfff6b}h1 span{display:block;color:#ffbf38;text-shadow:0 4px #8a4e09,0 8px #3b250d,0 0 24px #ffb52e5c}
-p{margin:16px auto 22px;max-width:320px;color:#c0dce8;font-size:14px;line-height:1.5}
-a{min-height:68px;display:flex;align-items:center;justify-content:center;gap:12px;padding:14px 16px;border:2px solid #bafaff;border-radius:15px;background:linear-gradient(180deg,#4deeff,#078dbd);color:#042234;text-decoration:none;font-size:clamp(14px,4vw,17px);font-weight:1000;letter-spacing:.025em;box-shadow:0 6px #075d7b,0 0 30px #00dfff70;transition:transform .15s}a:active{transform:translateY(3px)}a svg{width:28px;height:28px;flex:none}.foot{margin-top:22px;color:#75a2b7;font-size:10px;letter-spacing:.18em;text-transform:uppercase}
-@media(max-width:370px){.card{padding:20px 14px}.scene{height:225px}.avatar{transform:translateX(-50%) scale(.9);transform-origin:top center}}
-</style></head><body><main><section class="card"><div class="eyebrow">Добро пожаловать в алмазную шахту</div><div class="scene" aria-hidden="true"><i class="torch left"></i><i class="torch right"></i><div class="avatar"><div class="hood"><div class="face"><i class="eye a"></i><i class="eye b"></i><div class="mask"></div></div></div><div class="pickaxe"></div></div><i class="gem g1"></i><i class="gem g2"></i></div><h1>Игра <span>тут</span></h1><p>Присоединяйся к нашему Telegram, чтобы перейти к игре.</p><a href="https://t.me/+XuS1pnmkSJQ3ZWYy" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.6 4.2 18.4 19c-.24 1.05-.86 1.3-1.75.82l-4.84-3.57-2.34 2.25c-.26.26-.48.48-.98.48l.35-4.92 8.96-8.1c.39-.35-.09-.55-.6-.2L6.13 12.9l-4.75-1.49c-1.03-.32-1.05-1.03.22-1.53L20.2 2.7c.86-.32 1.61.2 1.4 1.5Z"/></svg>ПЕРЕЙТИ В TELEGRAM</a><div class="foot">Алмазная шахта • Найди свой путь</div></section></main></body></html>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#020b16}body{font-family:Arial,Helvetica,sans-serif;color:#fff}
+main{min-height:100svh;display:flex;justify-content:center;background:radial-gradient(ellipse at 50% 48%,#07537c 0,#06213b 36%,#020b16 78%);overflow:hidden}
+.poster{width:min(100%,520px);min-height:100svh;aspect-ratio:2/3;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;padding:0 5.5% 5%;background:linear-gradient(180deg,#09182b 0%,#06314c 48%,#031426 100%);isolation:isolate}
+.mine{position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 48% 37%,#087ba8 0,transparent 35%),linear-gradient(135deg,#111c32 0 12%,transparent 12% 88%,#101a2c 88%),repeating-linear-gradient(0deg,#17253a 0 42px,#0b192c 43px 84px),repeating-linear-gradient(90deg,transparent 0 48px,#293a50 49px 52px)}
+.mine:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 0 18%,#14283caa 18% 24%,transparent 24% 75%,#14283cbb 75% 82%,transparent 82%),repeating-linear-gradient(90deg,transparent 0 72px,#7a9ab01b 73px 76px),repeating-linear-gradient(0deg,transparent 0 72px,#7a9ab01b 73px 76px)}
+.block{position:absolute;width:18%;aspect-ratio:1;background:linear-gradient(135deg,#29364b,#101c30 65%,#070f1e);border:5px solid #344359;box-shadow:inset 0 0 0 5px #0c1729,0 9px 16px #0008}
+.ore{background:linear-gradient(135deg,#a2ffff,#00cfff 35%,#075e9b 70%,#041e3c);border-color:#2a6685;box-shadow:0 0 24px #00dfff,inset 0 0 12px #d7ffff}
+.b1{left:-5%;top:9%}.b2{right:-6%;top:15%;width:22%}.b3{left:-7%;top:47%;width:20%}.b4{right:-5%;top:59%;width:22%}.b5{left:3%;bottom:6%;width:22%}.b6{right:4%;bottom:2%;width:25%}
+.lamp{position:absolute;top:3%;width:12%;height:8%;background:linear-gradient(90deg,#543018,#a76624);border:5px solid #392519;box-shadow:0 0 30px 13px #ff9d22;z-index:-1}.lamp:after{content:"";position:absolute;inset:15%;background:#ffe66b;box-shadow:0 0 20px 9px #ffb329}.lamp.l{left:8%}.lamp.r{right:8%;top:11%}
+h1{position:relative;z-index:4;margin:0;margin-top:43%;text-align:center;font-weight:1000;font-size:clamp(66px,17vw,104px);line-height:.76;letter-spacing:-.075em;text-transform:uppercase;filter:drop-shadow(0 8px 0 #081421) drop-shadow(0 0 12px #00dfff88)}
+h1 b{display:block;color:#f7f9ff;-webkit-text-stroke:1px #a7bdce;text-shadow:0 3px #8798a9,0 7px #263c50,0 12px #0a1728}
+h1 span{display:block;margin-top:10px;color:#ffc22c;-webkit-text-stroke:1px #fff0a0;text-shadow:0 3px #c77b11,0 7px #73400a,0 12px #26190c}
+.hero{position:absolute;z-index:2;top:2%;left:50%;width:88%;height:43%;transform:translateX(-50%);pointer-events:none}
+.hero svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 14px #00cfff)}
+.diamonds{position:absolute;z-index:3;top:51%;width:16%;height:5%;background:linear-gradient(135deg,#f1ffff 0 12%,#30dfff 13% 48%,#0676b5 49% 72%,#b7faff 73%);clip-path:polygon(50% 0,100% 35%,50% 100%,0 35%);filter:drop-shadow(0 0 10px #00cfff)}
+.d1{left:5%}.d2{right:5%}
+.cta{position:absolute;z-index:6;left:6%;right:6%;bottom:12%;height:10%;min-height:70px;border-radius:999px;border:5px solid #8effff;background:linear-gradient(180deg,#00d9ff,#087db6);box-shadow:0 0 0 3px #00bfe8,0 0 28px 10px #00dfffaa,inset 0 3px 10px #e7ffffaa;display:flex;align-items:center;justify-content:center;gap:12px;color:white;text-decoration:none;font-weight:1000;font-size:clamp(19px,5.4vw,30px);letter-spacing:.025em;text-shadow:0 3px #07304d,0 5px #061a2c}
+.cta svg{width:18%;max-width:68px;height:auto;filter:drop-shadow(0 3px 2px #001d35)}
+.rays{position:absolute;z-index:-1;bottom:5%;left:-40%;width:180%;height:35%;background:repeating-conic-gradient(from 0deg at 50% 100%,#05dfff20 0deg 5deg,transparent 5deg 12deg);mask-image:linear-gradient(transparent,#000)}
+.chest{position:absolute;z-index:2;bottom:0;left:7%;width:34%;height:13%;background:linear-gradient(145deg,#a45b19,#301b14 65%);border:7px solid #1b2535;box-shadow:0 0 0 3px #ffb52e,inset 0 0 0 5px #f7a52b;transform:skewY(-5deg)}
+.chest:before{content:"";position:absolute;left:-3%;right:-3%;top:-24%;height:38%;background:linear-gradient(135deg,#ffd15a,#7b3f12);border:6px solid #252b38;transform:skewY(-9deg)}
+.chest:after{content:"◆ ◆ ◆";position:absolute;top:5%;left:10%;color:#7ff5ff;text-shadow:0 0 14px #00dfff;font-size:25px}
+@media(min-aspect-ratio:3/4){.poster{min-height:100svh;width:auto;height:100svh}.cta{bottom:11%}}
+@media(max-width:360px){h1{margin-top:42%;font-size:17vw}.cta{font-size:18px;min-height:62px}}
+</style>
+</head>
+<body><main><section class="poster" aria-label="Игра тут">
+<div class="mine"></div><i class="block b1 ore"></i><i class="block b2"></i><i class="block b3 ore"></i><i class="block b4"></i><i class="block b5"></i><i class="block b6 ore"></i><i class="lamp l"></i><i class="lamp r"></i><div class="rays"></div>
+<div class="hero" aria-hidden="true">
+<svg viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="hood" x2="1" y2="1"><stop stop-color="#526b88"/><stop offset=".5" stop-color="#182b43"/><stop offset="1" stop-color="#071426"/></linearGradient><linearGradient id="skin" x2="0" y2="1"><stop stop-color="#ffd18c"/><stop offset="1" stop-color="#a85b32"/></linearGradient><linearGradient id="pick" x2="0" y2="1"><stop stop-color="#efffff"/><stop offset=".45" stop-color="#18dcff"/><stop offset="1" stop-color="#075b9b"/></linearGradient></defs>
+<path d="M65 395 12 250 60 93 177 12 303 40 382 139 350 315 278 394Z" fill="url(#hood)" stroke="#7beeff" stroke-width="10"/>
+<path d="M102 110 181 50 278 75 323 155 294 267 211 310 117 265 77 177Z" fill="url(#skin)" stroke="#263c56" stroke-width="9"/>
+<path d="M93 133 171 65 274 88 311 144 250 123 191 115 132 152Z" fill="#3a281f"/>
+<path d="M119 170 179 164 172 194 121 199Z" fill="#073b70"/><path d="M220 160 279 155 268 190 220 194Z" fill="#073b70"/>
+<path d="M139 172 161 174 157 190 137 188Z" fill="#69eaff"/><path d="M239 168 262 165 256 184 236 187Z" fill="#69eaff"/>
+<path d="M111 211 286 205 272 269 194 294 123 263Z" fill="#07101d" stroke="#c4faff" stroke-width="7"/>
+<path d="m169 232 23 24 22-24 16 16 20-25" fill="none" stroke="#fff" stroke-width="8"/>
+<path d="M37 283 91 247 153 269 230 330 192 404 63 384Z" fill="#17283e" stroke="#718aa4" stroke-width="12"/>
+<path d="M220 298 296 266 361 304 328 373 245 359Z" fill="#d08a51" stroke="#ffdaa2" stroke-width="10"/>
+<g transform="translate(285 28) rotate(25)"><path d="M49 92 74 92 74 355 49 355Z" fill="#a66a35" stroke="#392519" stroke-width="8"/><path d="M4 75 112 75 95 20 24 20Z" fill="url(#pick)" stroke="#d5ffff" stroke-width="9"/><path d="M26 20 46 75M78 20 61 75" stroke="#fff" stroke-width="5"/></g>
+</svg></div>
+<h1><b>ИГРА</b><span>ТУТ</span></h1><i class="diamonds d1"></i><i class="diamonds d2"></i><div class="chest"></div>
+<a class="cta" href="https://t.me/+XuS1pnmkSJQ3ZWYy" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="#fff" stroke="#07304d" stroke-width="3" d="M8 28 55 9 44 55 29 42 20 51 21 35Z"/><path fill="#1b9dce" d="m21 35 34-26-26 33Z"/></svg>НАШ TELEGRAM</a>
+</section></main></body></html>
